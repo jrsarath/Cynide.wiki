@@ -1,1 +1,0 @@
-Cynide - Made with ❤️ in Kolkata
